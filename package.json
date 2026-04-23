@@ -1,0 +1,11 @@
+{
+  "name": "gutu-app-platform-dev-console",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "../../gutu-core/framework/core/*",
+    "../../libraries/*/framework/libraries/*",
+    "../../plugins/*/framework/builtin-plugins/*"
+  ]
+}
